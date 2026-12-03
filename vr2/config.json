@@ -344,6 +344,18 @@
             "25": "ep25-5YWp5Lqs.m3u8",
             "26": "ep26-5YWp5Lqs.m3u8"
           }
+        },
+        "21": {
+          "name": "此刻的生活",
+          "image": "https://cdn.picsu.pics/upload/vod/20261203-1/66c3600d6a38c05e4f7b33f354862780.webp",
+          "url": "/title/490359.html",
+          "total_episodes": 1,
+          "episodes": {
+            "1": "ep01-5q2k5Yi7.m3u8",
+            "2": "ep02-5q2k5Yi7.m3u8",
+            "3": "ep03-5q2k5Yi7.m3u8",
+            "4": "ep04-5q2k5Yi7.m3u8"
+          }
         }
       }
     },
