@@ -291,7 +291,7 @@
           "name": "此刻的生活",
           "image": "https://cdn.picsu.pics/upload/vod/20261203-1/d816ba6837e419430447c32bf8bd06d6.jpg",
           "url": "/title/490359.html",
-          "total_episodes": 1,
+          "total_episodes": 30,
           "episodes": {
             "1": "ep01-5q2k5Yi7.m3u8",
             "2": "ep02-5q2k5Yi7.m3u8",
@@ -308,18 +308,13 @@
           }
         },
         "22": {
-          "name": "疾風勁草",
-          "image": "https://cdn.picsu.pics/upload/vod/20261204-1/eddfd8b977bebde72bf9dc2b99440e8d.jpg",
-          "url": "/title/490452.html",
+          "name": "第二個信號",
+          "image": "https://cdn.picsu.pics/upload/vod/20261208-1/0547da28c81a6a016c56df1f075f2cc4.jpg",
+          "url": "/title/490882.html",
           "total_episodes": null,
           "episodes": {
-            "1": "ep01-55a-6aKo.m3u8",
-            "2": "ep02-55a-6aKo.m3u8",
-            "3": "ep03-55a-6aKo.m3u8",
-            "4": "ep04-55a-6aKo.m3u8",
-            "5": "ep05-55a-6aKo.m3u8",
-            "6": "ep06-55a-6aKo.m3u8",
-            "7": "ep07-55a-6aKo.m3u8"
+            "1": "ep01-56ys5LqM.m3u8",
+            "2": "ep02-56ys5LqM.m3u8"
           }
         }
       }
