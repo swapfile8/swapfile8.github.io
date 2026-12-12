@@ -347,6 +347,48 @@
             "11": "ep11-55a-6aKo.m3u8",
             "12": "ep12-55a-6aKo.m3u8"
           }
+        },
+        "24": {
+          "name": "唐宮奇案之青霧風鳴",
+          "image": "https://img.1777cdn.com/upload/vod/20260205-1/76841749e4d3bc2027c21dc71e5cfd28.jpg",
+          "url": "/title/426551.html",
+          "total_episodes": 34,
+          "episodes": {
+            "1": "ep01-5ZSQ5a6u.m3u8",
+            "2": "ep02-5ZSQ5a6u.m3u8",
+            "3": "ep03-5ZSQ5a6u.m3u8",
+            "4": "ep04-5ZSQ5a6u.m3u8",
+            "5": "ep05-5ZSQ5a6u.m3u8",
+            "6": "ep06-5ZSQ5a6u.m3u8",
+            "7": "ep07-5ZSQ5a6u.m3u8",
+            "8": "ep08-5ZSQ5a6u.m3u8",
+            "9": "ep09-5ZSQ5a6u.m3u8",
+            "10": "ep10-5ZSQ5a6u.m3u8",
+            "11": "ep11-5ZSQ5a6u.m3u8",
+            "12": "ep12-5ZSQ5a6u.m3u8",
+            "13": "ep13-5ZSQ5a6u.m3u8",
+            "14": "ep14-5ZSQ5a6u.m3u8",
+            "15": "ep15-5ZSQ5a6u.m3u8",
+            "16": "ep16-5ZSQ5a6u.m3u8",
+            "17": "ep17-5ZSQ5a6u.m3u8",
+            "18": "ep18-5ZSQ5a6u.m3u8",
+            "19": "ep19-5ZSQ5a6u.m3u8",
+            "20": "ep20-5ZSQ5a6u.m3u8",
+            "21": "ep21-5ZSQ5a6u.m3u8",
+            "22": "ep22-5ZSQ5a6u.m3u8",
+            "23": "ep23-5ZSQ5a6u.m3u8",
+            "24": "ep24-5ZSQ5a6u.m3u8",
+            "25": "ep25-5ZSQ5a6u.m3u8",
+            "26": "ep26-5ZSQ5a6u.m3u8",
+            "27": "ep27-5ZSQ5a6u.m3u8",
+            "28": "ep28-5ZSQ5a6u.m3u8",
+            "29": "ep29-5ZSQ5a6u.m3u8",
+            "30": "ep30-5ZSQ5a6u.m3u8",
+            "31": "ep31-5ZSQ5a6u.m3u8",
+            "32": "ep32-5ZSQ5a6u.m3u8",
+            "33": "ep33-5ZSQ5a6u.m3u8",
+            "34": "ep34-5ZSQ5a6u.m3u8"
+          }
         }
       }
     },
