@@ -344,6 +344,18 @@
             "9": "ep09-5paw6IGK.m3u8",
             "10": "ep10-5paw6IGK.m3u8"
           }
+        },
+        "26": {
+          "name": "心訴",
+          "image": "https://cdn.picsu.pics/upload/vod/20261218-1/fa95362a173e0d7d554cf4ae78738fc2.jpg",
+          "url": "/title/492264.html",
+          "total_episodes": 85,
+          "episodes": {
+            "1": "ep01-5b-D6Ki0.m3u8",
+            "2": "ep02-5b-D6Ki0.m3u8",
+            "3": "ep03-5b-D6Ki0.m3u8",
+            "4": "ep04-5b-D6Ki0.m3u8"
+          }
         }
       }
     },
