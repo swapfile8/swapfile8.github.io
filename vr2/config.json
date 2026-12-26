@@ -287,7 +287,9 @@
             "13": "ep13-5b-D6Ki0.m3u8",
             "14": "ep14-5b-D6Ki0.m3u8",
             "15": "ep15-5b-D6Ki0.m3u8",
-            "16": "ep16-5b-D6Ki0.m3u8"
+            "16": "ep16-5b-D6Ki0.m3u8",
+            "17": "ep17-5b-D6Ki0.m3u8",
+            "18": "ep18-5b-D6Ki0.m3u8"
           }
         }
       }
@@ -296,7 +298,22 @@
       "site_base_url": "https://aigm.tv",
       "video_base_url": "https://bitbucket.org/me-space/vr2-alt-store/raw/master/vr2/gimy",
       "video_url_format": 3,
-      "videos": {}
+      "videos": {
+        "1": {
+          "name": "莓好遇見你",
+          "image": "https://cdn2.picsu.pics/upload/vod/20261007-1/e5c3a2d481e8db579e6aac952ff61191.jpg",
+          "url": "/play/exS5nzrcDbG",
+          "total_episodes": null,
+          "episodes": {
+            "1": "ep01-6I6T5aW9.m3u8",
+            "2": "ep02-6I6T5aW9.m3u8",
+            "3": "ep03-6I6T5aW9.m3u8",
+            "4": "ep04-6I6T5aW9.m3u8",
+            "5": "ep05-6I6T5aW9.m3u8",
+            "6": "ep06-6I6T5aW9.m3u8"
+          }
+        }
+      }
     },
     "usb-drive": {
       "site_base_url": "",
